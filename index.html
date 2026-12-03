@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Simpli-fi AI — Never Miss Another Call | AI Receptionists & Business Hub for SA SMEs</title>
-<meta name="description" content="A 24/7 AI receptionist for South African businesses: answers missed and after-hours calls, captures every lead and sends it to your CRM. From R499/month. Call the live demo: 043 023 0182." />
+<meta name="description" content="A 24/7 AI receptionist for South African businesses: answers missed and after-hours calls, captures every lead and sends it to your CRM. Launch pricing from R499/month. Call the live demo: 043 023 0182." />
 <link rel="canonical" href="https://www.simpli-fi.co.za/" />
 <meta name="theme-color" content="#111820" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -61,6 +61,11 @@
           "name": "Overflow — 150 minutes included",
           "price": "499",
           "priceCurrency": "ZAR",
+          "description": "Launch price for our first 20 customers; list price R799/month.",
+          "priceSpecification": [
+            { "@type": "UnitPriceSpecification", "price": "499", "priceCurrency": "ZAR", "unitText": "MONTH" },
+            { "@type": "UnitPriceSpecification", "priceType": "https://schema.org/ListPrice", "price": "799", "priceCurrency": "ZAR", "unitText": "MONTH" }
+          ],
           "url": "https://www.simpli-fi.co.za/#voicelab"
         },
         {
@@ -68,6 +73,11 @@
           "name": "AI Receptionist — 400 minutes included",
           "price": "799",
           "priceCurrency": "ZAR",
+          "description": "Launch price for our first 20 customers; list price R1,499/month.",
+          "priceSpecification": [
+            { "@type": "UnitPriceSpecification", "price": "799", "priceCurrency": "ZAR", "unitText": "MONTH" },
+            { "@type": "UnitPriceSpecification", "priceType": "https://schema.org/ListPrice", "price": "1499", "priceCurrency": "ZAR", "unitText": "MONTH" }
+          ],
           "url": "https://www.simpli-fi.co.za/#voicelab"
         }
       ]
@@ -80,7 +90,7 @@
         { "@type": "Question", "name": "What happens when a caller needs a person urgently?", "acceptedAnswer": { "@type": "Answer", "text": "On the AI Receptionist plan, Auria transfers urgent calls straight to a number you choose, so a real emergency reaches your team." } },
         { "@type": "Question", "name": "Can Auria book appointments into my calendar?", "acceptedAnswer": { "@type": "Answer", "text": "Not yet. She takes the caller's name, number and reason for calling, and the callback request lands in your Hub for your team to action." } },
         { "@type": "Question", "name": "Which languages does Auria speak?", "acceptedAnswer": { "@type": "Answer", "text": "English, with a South African voice." } },
-        { "@type": "Question", "name": "What if I use more than my included minutes?", "acceptedAnswer": { "@type": "Answer", "text": "Additional minutes are R1.50 each. Every plan is month-to-month, with no long-term contract." } },
+        { "@type": "Question", "name": "What if I use more than my included minutes?", "acceptedAnswer": { "@type": "Answer", "text": "Additional minutes are R1.50 each at launch pricing, for our first 20 customers (list price R2.50). Every plan is month-to-month, with no long-term contract." } },
         { "@type": "Question", "name": "How quickly can we go live?", "acceptedAnswer": { "@type": "Answer", "text": "Usually within days. We start with a short scoping call, then set up Auria's scripts and knowledge for your business." } },
         { "@type": "Question", "name": "What happens to my callers' information?", "acceptedAnswer": { "@type": "Answer", "text": "Calls are transcribed so your team gets the message. Some of the AI and cloud providers we use process information outside South Africa. Our privacy policy lists them and explains your callers' rights." } }
       ]
@@ -179,6 +189,8 @@
   .tier .price{font-size:2rem;font-weight:900;margin:16px 0 2px}
   .tier .price small{font-size:.85rem;font-weight:600;color:rgba(255,255,255,.5)}
   .tier .mins{font-size:.8rem;color:var(--aqua);font-weight:700;margin-bottom:18px}
+  .tier .list-price{font-size:.8rem;color:rgba(255,255,255,.55);margin-bottom:6px}
+  .tier .list-price b{font-weight:700;color:rgba(255,255,255,.75)}
   .tier ul{list-style:none;display:flex;flex-direction:column;gap:9px;font-size:.86rem;color:rgba(255,255,255,.75);margin-bottom:26px}
   .tier li::before{content:'✓ ';color:var(--aqua);font-weight:700}
   .tier .btn{margin-top:auto;justify-content:center}
@@ -292,7 +304,7 @@
   <div class="wrap hero-inner">
     <span class="label">AI Automation · East London, South Africa</span>
     <h1>Never miss<br/>another <span class="hl">call.</span></h1>
-    <p class="lead">Every unanswered ring is a customer choosing your competitor. Simpli-fi AI gives your business a receptionist that answers 24/7, captures every caller's details, and hands your team the message to call back — starting from R499 a month.</p>
+    <p class="lead">Every unanswered ring is a customer choosing your competitor. Simpli-fi AI gives your business a receptionist that answers 24/7, captures every caller's details, and hands your team the message to call back — launch pricing from R499 a month.</p>
     <div class="hero-ctas">
       <div class="hero-cta-pair">
         <a href="tel:0430230182" class="btn btn-aqua">📞 Talk to our AI</a>
@@ -352,6 +364,7 @@
         <h3>Overflow</h3>
         <p class="role">Keep your number and your team — we catch what they can't. Lunch, after-hours, busy lines.</p>
         <div class="price">R499<small>/month</small></div>
+        <div class="list-price">Launch price · list price <b>R799</b>/month</div>
         <div class="mins">150 minutes included</div>
         <ul>
           <li>Answers missed & after-hours calls</li>
@@ -367,6 +380,7 @@
         <h3>AI Receptionist</h3>
         <p class="role">Your full front desk — every call answered, every enquiry handled, every lead captured.</p>
         <div class="price">R799<small>/month</small></div>
+        <div class="list-price">Launch price · list price <b>R1 499</b>/month</div>
         <div class="mins">400 minutes included</div>
         <ul>
           <li>Everything in Overflow</li>
@@ -391,7 +405,7 @@
         <a href="#contact" class="btn btn-ghost">Talk to us</a>
       </div>
     </div>
-    <p class="lab-note">Founding-customer pricing. Additional minutes at R1.50/min — transparent, no surprises. All plans month-to-month with no long-term contracts. Setup subject to a scoping assessment.</p>
+    <p class="lab-note">Launch pricing for our first 20 customers. Additional minutes R1.50/min at launch pricing (list price R2.50/min) — transparent, no surprises. All plans month-to-month with no long-term contracts. Setup subject to a scoping assessment.</p>
   </div>
 </section>
 
@@ -491,7 +505,7 @@
       <details class="reveal"><summary>What happens when a caller needs a person urgently?</summary><p>On the AI Receptionist plan, Auria transfers urgent calls straight to a number you choose, so a real emergency reaches your team.</p></details>
       <details class="reveal"><summary>Can Auria book appointments into my calendar?</summary><p>Not yet. She takes the caller's name, number and reason for calling, and the callback request lands in your Hub for your team to action.</p></details>
       <details class="reveal"><summary>Which languages does Auria speak?</summary><p>English, with a South African voice.</p></details>
-      <details class="reveal"><summary>What if I use more than my included minutes?</summary><p>Additional minutes are R1.50 each. Every plan is month-to-month, with no long-term contract.</p></details>
+      <details class="reveal"><summary>What if I use more than my included minutes?</summary><p>Additional minutes are R1.50 each at launch pricing, for our first 20 customers (list price R2.50). Every plan is month-to-month, with no long-term contract.</p></details>
       <details class="reveal"><summary>How quickly can we go live?</summary><p>Usually within days. We start with a short scoping call, then set up Auria's scripts and knowledge for your business.</p></details>
       <details class="reveal"><summary>What happens to my callers' information?</summary><p>Calls are transcribed so your team gets the message. Some of the AI and cloud providers we use process information outside South Africa. Our <a href="/privacy.html">privacy policy</a> lists them and explains your callers' rights.</p></details>
     </div>
