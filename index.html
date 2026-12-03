@@ -38,7 +38,7 @@
       "alternateName": "Simpli-fi AI",
       "url": "https://www.simpli-fi.co.za/",
       "logo": "https://www.simpli-fi.co.za/apple-touch-icon.png",
-      "email": "russell@simpli-fi.co.za",
+      "email": "info@simpli-fi.co.za",
       "telephone": "+27430230182",
       "address": {
         "@type": "PostalAddress",
@@ -509,7 +509,7 @@
     <div class="contact-grid">
       <div class="reveal">
         <div class="cd"><div class="ico">📞</div><div><label>Phone — answered by Auria, 24/7</label><span><a href="tel:0430230182">043 023 0182</a></span></div></div>
-        <div class="cd"><div class="ico">✉️</div><div><label>Email</label><span><a href="mailto:russell@simpli-fi.co.za">russell@simpli-fi.co.za</a></span></div></div>
+        <div class="cd"><div class="ico">✉️</div><div><label>Email</label><span><a href="mailto:info@simpli-fi.co.za">info@simpli-fi.co.za</a></span></div></div>
         <div class="cd"><div class="ico">📍</div><div><label>Based in</label><span>East London, Eastern Cape — serving all of South Africa</span></div></div>
         <div class="cd"><div class="ico">🕗</div><div><label>Office hours</label><span>Mon–Fri, 8:00–17:00 · Auria answers around the clock</span></div></div>
       </div>
@@ -594,7 +594,7 @@
     }catch(err){
       btn.disabled=false;btn.textContent=btnText;
       leadStatus.style.display='block';leadStatus.style.color='#c0392b';
-      leadStatus.innerHTML='Something went wrong sending your request. Please call <a href="tel:0430230182">043 023 0182</a> or email <a href="mailto:russell@simpli-fi.co.za">russell@simpli-fi.co.za</a>.';
+      leadStatus.innerHTML='Something went wrong sending your request. Please call <a href="tel:0430230182">043 023 0182</a> or email <a href="mailto:info@simpli-fi.co.za">info@simpli-fi.co.za</a>.';
     }
   });
 </script>
@@ -652,7 +652,7 @@
       var data=await res.json();typing(false);
       var reply=(data&&data.reply)||"Sorry, something went wrong — please call 043 023 0182.";
       bubble('bot',reply);history.push({role:'user',content:text});history.push({role:'assistant',content:reply});
-    }catch(e){typing(false);bubble('bot',"Sorry, I couldn't reach us right now. Please call 043 023 0182 or email russell@simpli-fi.co.za.");}
+    }catch(e){typing(false);bubble('bot',"Sorry, I couldn't reach us right now. Please call 043 023 0182 or email info@simpli-fi.co.za.");}
   }
   function openPanel(){panel.classList.add('open');if(!greeted&&welcome){greeted=true;bubble('bot',welcome);}input.focus();}
   function init(){
